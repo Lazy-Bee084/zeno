@@ -84,6 +84,7 @@ canvas{position:absolute;left:0;top:0;image-rendering:pixelated;touch-action:non
 [hidden]{display:none!important}
 #ld{position:absolute;inset:0;z-index:20;background:#140f1a;display:grid;place-items:center;text-align:center;animation:ldi .16s}#ld[hidden]{display:none}#ld.out{opacity:0;transition:opacity .2s;pointer-events:none}@keyframes ldi{0%{opacity:0}}#ldj{width:204px;height:200px;margin:0 auto;background:url(jino.png) 0 -1430px/1632px auto no-repeat;image-rendering:pixelated;animation:ldr .72s steps(8) infinite,ldh .36s ease-in-out infinite alternate}@keyframes ldr{to{background-position-x:-1632px}}@keyframes ldh{to{translate:0 -14px}}#ldf{height:42px;display:flex;gap:14px;justify-content:center;align-items:flex-end;margin-top:2px}#ldf img{height:26px;image-rendering:pixelated;animation:ldb .5s ease-in-out infinite alternate}@keyframes ldb{to{transform:translateY(-15px) rotate(14deg)}}#ldw{margin:12px 0 2px;font-size:24px;letter-spacing:5px;color:var(--gold)}#ldw i{font-style:normal;display:inline-block;animation:ldb .42s ease-in-out infinite alternate}#ldw i:nth-child(2){animation-delay:.06s}#ldw i:nth-child(3){animation-delay:.12s}#ldw i:nth-child(4){animation-delay:.18s}#ldw i:nth-child(5){animation-delay:.24s}#ldw i:nth-child(6){animation-delay:.3s}#ldw i:nth-child(7){animation-delay:.36s}#ldt{color:#cdb795;font-size:15px}@media(prefers-reduced-motion:reduce){#ldj,#ldf img,#ldw i{animation-duration:2s}}
 .pkw{display:flex;gap:8px;margin:0 0 10px}#card .pkw button{flex:1;margin:0;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;font-size:16px;min-height:86px;background:#2c1a2c;border:2px solid #5c4660}#card .pkw button.on{border-color:var(--gold);background:#5a2a3c}.pkw b{font-weight:400}
+#opt textarea{width:100%;font:14px/1.4 monospace;background:#140f1a;color:var(--cr,#f0e2c4);border:2px solid #5c4660;padding:8px;margin:8px 0;user-select:text;-webkit-user-select:text}.bkl button{width:auto;margin:0;padding:4px 12px;min-height:44px;flex:none}.bkl li{align-items:center}
 </style>
 </head>
 <body>
@@ -96,36 +97,36 @@ canvas{position:absolute;left:0;top:0;image-rendering:pixelated;touch-action:non
 <div id="card" hidden><div id="in"></div></div>
 <div id="man" hidden><div id="manin"></div></div><div id="opt" hidden><div id="optin"></div></div><div id="chat" hidden><div id="cmenu"></div><div id="cbody" hidden><div id="cscene"><div id="cwho" role="img" aria-label="角色"></div><div id="cemo"></div><div id="cpic" hidden><div id="cpim" role="img" aria-label="手機裡的圖"></div></div><input id="cfile" type="file" accept="image/*" hidden><div id="chd"><span id="chea"></span><i id="cbar"></i><small id="cnt"></small></div><button id="chow" type="button">怎麼變熟</button><button id="clog" type="button">紀錄</button></div><div id="cyou"></div><div id="cbox"><b id="cnm"></b><p id="ctx" role="status"></p><span id="cgo">▼</span></div><form id="cin"><button type="button" id="cimg" aria-label="傳圖給他看">圖</button><input id="cmsg" autocomplete="off" maxlength="200" enterkeyhint="send" placeholder="想說什麼都可以" aria-label="打字跟他說話"><button>說</button></form><div id="copt"></div><button id="cx" type="button">離開</button><div id="clist" hidden></div><button id="cbig" type="button" hidden aria-label="把傳單放下"><img id="cbim" alt="一張傳單，上面有個不眨眼的紫色芋圓，寫著：你有在眨眼嗎"><span>點一下，移開視線</span></button></div></div>
 </main>
-<script src="lang.js"></script><script src="deco.js"></script><script src="art.js"></script>
-<script src="art2.js"></script>
-<script src="art3.js"></script>
-<script src="songs.js"></script><script src="music.js"></script>
-<script src="talk.js"></script>
-<script src="s2t.js"></script>
-<script src="say1.js"></script>
-<script src="say2.js"></script>
-<script src="say3.js"></script>
-<script src="pat.js"></script><script src="nite.js"></script><script src="chat.js"></script>
-<script src="gear.js"></script>
-<script src="bossx.js"></script><script src="hunt.js"></script>
-<script src="say4.js"></script>
-<script src="more.js"></script>
-<script src="more2.js"></script>
-<script src="stall.js"></script>
-<script src="egg.js"></script>
-<script src="pic.js"></script>
-<script src="gou.js"></script>
-<script src="naidan.js"></script>
-<script src="meme.js"></script>
-<script src="or.js"></script><script src="orx.js"></script>
-<script src="sail.js"></script><script src="cookie.js"></script><script src="cut.js"></script><script src="fish.js"></script><script src="fshp.js"></script><script src="eat.js"></script><script src="pno.js"></script><script src="run.js"></script><script src="dan.js"></script><script src="mgx.js"></script><script src="mrg.js"></script><script src="qte.js"></script><script src="mon.js"></script><script src="monx.js"></script><script src="mnz.js"></script><script src="fld.js"></script><script src="mine.js"></script><script src="csx.js"></script><script src="cas.js"></script><script src="petx.js"></script><script src="eho.js"></script><script src="mini.js"></script>
-<script src="say5.js"></script>
-<script src="say6.js"></script>
-<script src="pal.js"></script><script src="skt.js"></script>
-<script src="add1.js"></script>
-<script src="hero.js"></script>
-<script src="twmap.js"></script>
-<script src="twq.js"></script><script src="cats.js"></script><script src="wld.js"></script><script src="tch.js"></script><script src="tw2.js"></script><script src="tw.js"></script><script src="rm2.js"></script><script src="bee.js"></script><script src="bee2.js"></script>
-<script src="game.js"></script>
+<script src="lang.js?v=54e0f219"></script><script src="deco.js?v=54e0f219"></script><script src="art.js?v=54e0f219"></script>
+<script src="art2.js?v=54e0f219"></script>
+<script src="art3.js?v=54e0f219"></script>
+<script src="songs.js?v=54e0f219"></script><script src="music.js?v=54e0f219"></script>
+<script src="talk.js?v=54e0f219"></script>
+<script src="s2t.js?v=54e0f219"></script>
+<script src="say1.js?v=54e0f219"></script>
+<script src="say2.js?v=54e0f219"></script>
+<script src="say3.js?v=54e0f219"></script>
+<script src="pat.js?v=54e0f219"></script><script src="nite.js?v=54e0f219"></script><script src="chat.js?v=54e0f219"></script>
+<script src="gear.js?v=54e0f219"></script>
+<script src="bossx.js?v=54e0f219"></script><script src="hunt.js?v=54e0f219"></script>
+<script src="say4.js?v=54e0f219"></script>
+<script src="more.js?v=54e0f219"></script>
+<script src="more2.js?v=54e0f219"></script>
+<script src="stall.js?v=54e0f219"></script>
+<script src="egg.js?v=54e0f219"></script>
+<script src="pic.js?v=54e0f219"></script>
+<script src="gou.js?v=54e0f219"></script>
+<script src="naidan.js?v=54e0f219"></script>
+<script src="meme.js?v=54e0f219"></script>
+<script src="or.js?v=54e0f219"></script><script src="orx.js?v=54e0f219"></script>
+<script src="sail.js?v=54e0f219"></script><script src="cookie.js?v=54e0f219"></script><script src="cut.js?v=54e0f219"></script><script src="fish.js?v=54e0f219"></script><script src="fshp.js?v=54e0f219"></script><script src="eat.js?v=54e0f219"></script><script src="pno.js?v=54e0f219"></script><script src="run.js?v=54e0f219"></script><script src="dan.js?v=54e0f219"></script><script src="mgx.js?v=54e0f219"></script><script src="mrg.js?v=54e0f219"></script><script src="qte.js?v=54e0f219"></script><script src="mon.js?v=54e0f219"></script><script src="monx.js?v=54e0f219"></script><script src="mnz.js?v=54e0f219"></script><script src="fld.js?v=54e0f219"></script><script src="mine.js?v=54e0f219"></script><script src="csx.js?v=54e0f219"></script><script src="cas.js?v=54e0f219"></script><script src="petx.js?v=54e0f219"></script><script src="eho.js?v=54e0f219"></script><script src="mini.js?v=54e0f219"></script>
+<script src="say5.js?v=54e0f219"></script>
+<script src="say6.js?v=54e0f219"></script>
+<script src="pal.js?v=54e0f219"></script><script src="skt.js?v=54e0f219"></script>
+<script src="add1.js?v=54e0f219"></script>
+<script src="hero.js?v=54e0f219"></script>
+<script src="twmap.js?v=54e0f219"></script>
+<script src="twq.js?v=54e0f219"></script><script src="cats.js?v=54e0f219"></script><script src="wld.js?v=54e0f219"></script><script src="tch.js?v=54e0f219"></script><script src="tw2.js?v=54e0f219"></script><script src="tw.js?v=54e0f219"></script><script src="rm2.js?v=54e0f219"></script><script src="bee.js?v=54e0f219"></script><script src="bee2.js?v=54e0f219"></script>
+<script src="bkp.js?v=54e0f219"></script><script src="game.js?v=54e0f219"></script>
 </body>
 </html>
